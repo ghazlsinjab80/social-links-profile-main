@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Social links profile</title>
+
+  <style>
+    body{
+      background-color: hsl(0, 0%, 8%);
+      font-family: "Inter", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background-color: hsl(0, 0%, 12%);
+      width: 450px;
+      border-radius: 10px;
+      padding: 36px;
+      box-sizing: border-box;
+    }
+    #profile {
+      height: 80px;
+      width: 80px;
+      border-radius: 50%;
+    }
+    .btn {
+      background-color:hsl(0, 0%, 20%) ;
+      color: hsl(0, 0%, 100%);
+      border: 0;
+      padding-top: 15px;
+      padding-bottom: 15px;
+      border-radius: 7px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 15px;
+      width: 100%;
+    }
+    .btns {
+      display: flex;
+      flex-direction: column;
+      width: 85%;
+      gap: 15px;
+    }
+    .btns a {
+      width: 100%;
+    }
+    .btn:active {
+      background-color:hsl(75, 94%, 57%) ;
+      color: hsl(0, 0%, 8%);
+      cursor: pointer;
+    } 
+    @media (max-width: 480px) {
+  body {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .card {
+    width: 100%;
+    padding: 24px;
+  }
+
+  .btns {
+    width: 100%;
+  }
+  .btn {
+    font-size: 13px;
+  }
+}
+  </style>
+</head>
+<body>
+<div class="card">
+  <img id="profile" src="./assets/images/avatar-jessica.jpeg" alt="Jessica Randall">
+  <h1 style="color: hsl(0, 0%, 100%); margin-bottom: 0;">Jessica Randall</h1>
+  <h3 style="color: hsl(75, 94%, 57%); margin-top: 7px; font-size: 16px;">London, United Kingdom</h3>
+  <p style="color: hsl(0, 0%, 100%); font-size: 14px ;">"Front-end developer and avid reader."</p>
+  <div class="btns">
+  <a href="#"><button class="btn">GitHub</button></a>
+  <a href="#"><button class="btn">Frontend Mentor</button></a>
+  <a href="#"><button class="btn">LinkedIn</button></a>
+  <a href="#"><button class="btn">Twitter</button></a>
+  <a href="#"><button class="btn">Instagram</button></a>
+  </div>
+  </div>
+
+</body>
+</html>
